@@ -1,0 +1,102 @@
+<div class="b4m-connect">
+	<div class="b4m-hero">
+		<img class="b4m-logo" src="/assets/bots4me_connect/images/bots4me_logo.png" alt="" width="72" height="72">
+		<div>
+			<h2 class="b4m-title">Connect ERPNext to BOTS4.me</h2>
+			<p class="b4m-lead">
+				BOTS4.me is an external service by TreeLab OÜ (Estonia). Its apps run on BOTS4.me's
+				servers and work with your ERPNext data through the Frappe REST API, using the API key
+				and API secret of an integration user that you create. You need a BOTS4.me account.
+			</p>
+		</div>
+	</div>
+
+	<div class="b4m-card">
+		<h4>Apps that work with ERPNext today (ERPNext 15 and 16)</h4>
+		<ul>
+			<li><strong>Mail2ERP</strong>: customer orders and RFQs that arrive by email (PDF, Excel,
+				scanned images, any language) go into ERPNext.</li>
+			<li><strong>AutoCASH</strong>: finds overdue invoices in ERPNext and sends payment reminders.</li>
+		</ul>
+		<p class="b4m-muted">
+			All apps and plans:
+			<a href="https://bots4.me/products/?utm_source=frappe_marketplace&amp;utm_medium=listing&amp;utm_campaign=erpnext_connect"
+				target="_blank" rel="noopener noreferrer">bots4.me/products</a>
+		</p>
+	</div>
+
+	<div class="b4m-step">
+		<span class="b4m-num">1</span>
+		<div class="b4m-step-body">
+			<h4>Create an integration user</h4>
+			<ul>
+				<li>In ERPNext go to <strong>Users</strong> and create a user named
+					<strong>BOTS4.me Integration</strong>, with an email address that you control.</li>
+				<li>Give it these roles: <strong>Sales User</strong>, <strong>Purchase User</strong>,
+					<strong>Stock User</strong>, <strong>Accounts User</strong>,
+					<strong>Sales Master Manager</strong> and <strong>Purchase Master Manager</strong>.</li>
+			</ul>
+			<p class="b4m-why">
+				<strong>Why these roles:</strong> BOTS4.me can read and write only what the user's roles
+				allow. The Sales, Purchase, Stock and Accounts roles cover orders, items, stock and
+				invoices. Without the two Master Manager roles ERPNext hides prices from the API.
+				<br>
+				<strong>Why a separate user:</strong> you see in ERPNext which records BOTS4.me created
+				or changed, and you can stop its access without touching anyone else's login.
+			</p>
+			<button class="btn btn-default btn-sm b4m-new-user">Open a new User form</button>
+			<span class="b4m-muted b4m-small">It only opens the form. You fill it in and save it yourself.</span>
+		</div>
+	</div>
+
+	<div class="b4m-step">
+		<span class="b4m-num">2</span>
+		<div class="b4m-step-body">
+			<h4>Generate the API key and API secret</h4>
+			<ul>
+				<li>Open the user, go to the <strong>Settings</strong> tab, section <strong>API Access</strong>.</li>
+				<li>Click <strong>Generate Keys</strong>.</li>
+				<li>Copy the <strong>API Secret</strong>: it is shown once. Copy the <strong>API Key</strong> from its field.</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="b4m-step">
+		<span class="b4m-num">3</span>
+		<div class="b4m-step-body">
+			<h4>Enter them in BOTS4.me</h4>
+			<ul>
+				<li><strong>ERPNext URL</strong>: the address of this site, <code class="b4m-site-url"></code></li>
+				<li><strong>API Key</strong>: from the integration user's API Access section</li>
+				<li><strong>API Secret</strong>: the one shown once when you generated the keys</li>
+			</ul>
+			<p class="b4m-muted">
+				Step-by-step guide with pictures:
+				<a href="https://bots4.me/guide-getting-connected/?utm_source=frappe_marketplace&amp;utm_medium=listing&amp;utm_campaign=erpnext_connect#erpnext-guide"
+					target="_blank" rel="noopener noreferrer">ERPNext / Frappe setup guide</a>
+			</p>
+		</div>
+	</div>
+
+	<div class="b4m-card">
+		<h4>Your data and your keys</h4>
+		<ul>
+			<li><strong>External service:</strong> BOTS4.me is not part of ERPNext or Frappe. Using it needs
+				a BOTS4.me account.</li>
+			<li><strong>What BOTS4.me accesses:</strong> the records of the apps you switch on in BOTS4.me,
+				through the API key, and only as far as the integration user's roles allow.</li>
+			<li><strong>How the keys are kept:</strong> BOTS4.me encrypts your API key and secret with
+				RSA-2048 the moment you save them.</li>
+			<li><strong>Stopping access:</strong> generate new keys for the integration user (the old
+				secret stops working) or disable the user.</li>
+			<li><strong>This app itself:</strong> it adds this page and nothing else. It sends no data,
+				stores no data and creates no users, roles or keys.</li>
+		</ul>
+		<p class="b4m-muted">
+			<a href="https://bots4.me/privacy-policy/?utm_source=frappe_marketplace&amp;utm_medium=listing&amp;utm_campaign=erpnext_connect"
+				target="_blank" rel="noopener noreferrer">Privacy policy</a>
+			&middot;
+			Questions: <a href="mailto:support@bots4.me">support@bots4.me</a>
+		</p>
+	</div>
+</div>
