@@ -16,13 +16,14 @@ You need a BOTS4.me account to use the service.
 1. **Create an integration user** "BOTS4.me Integration" with the roles Sales User,
    Purchase User, Stock User, Accounts User, Sales Master Manager and Purchase Master Manager.
    Without the two Master Manager roles ERPNext hides prices from the API.
+   The integration user is an ordinary user on your site.
    A button opens an empty New User form; you fill it in and save it yourself.
 2. **Generate the API key and API secret**: open the user, Settings tab, API Access,
    Generate Keys. The API Secret is shown once.
 3. **Enter them in BOTS4.me**: the ERPNext URL (the page shows this site's address),
    the API Key and the API Secret.
 
-Apps that work with ERPNext today (ERPNext 15 and 16): Mail2ERP (customer orders and RFQs
+Apps that work with ERPNext today: Mail2ERP (ERPNext 15–16; customer orders and RFQs
 from email go into ERPNext) and AutoCASH (payment reminders for overdue invoices).
 All apps: [bots4.me/products](https://bots4.me/products/?utm_source=frappe_marketplace&utm_medium=listing&utm_campaign=erpnext_connect).
 
@@ -38,10 +39,7 @@ Privacy policy: [bots4.me/privacy-policy](https://bots4.me/privacy-policy/?utm_s
 
 ## Screenshots
 
-<!-- Placeholders: add the PNG files before publishing. -->
-- `docs/screenshots/01-setup-page.png`: the BOTS4.me Connect page
-- `docs/screenshots/02-new-user-form.png`: the New User form opened from the page
-- `docs/screenshots/03-api-access.png`: Settings tab, API Access, Generate Keys
+Screenshots are added before submission.
 
 ## Compatibility
 
