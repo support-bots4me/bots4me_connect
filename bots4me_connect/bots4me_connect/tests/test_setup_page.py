@@ -23,6 +23,15 @@ class TestSetupPage(BaseTestCase):
 		self.assertIn("API Access", page.script)
 		self.assertTrue(page.style)
 
+	def test_template_has_no_plain_apostrophe(self):
+		# Frappe puts the page template into a single-quoted JS string; a plain apostrophe
+		# breaks the page script in the desk (SyntaxError). Use &#39; in the HTML instead.
+		path = frappe.get_app_path(
+			"bots4me_connect", "bots4me_connect", "page", "bots4me_connect", "bots4me_connect.html"
+		)
+		with open(path, encoding="utf-8") as f:
+			self.assertNotIn("'", f.read())
+
 	def test_apps_screen_permission(self):
 		frappe.set_user("Administrator")
 		self.assertTrue(has_app_permission())
