@@ -80,6 +80,8 @@ jobs:
         run: |
           sudo apt update
           sudo apt-get install mariadb-client
+          # Newer mariadb clients require TLS by default; the MariaDB 10.6 test container has none.
+          printf '[client]\nskip-ssl\n' > ~/.my.cnf
 
       - name: Setup
         run: |
